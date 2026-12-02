@@ -6,7 +6,7 @@ import toast from "react-hot-toast"
 
 const NoteCard = ({note,setNotes}) => {
 
-  const handleDelete = asynch (e,id) => {
+  const handleDelete = async (e,id) => {
     e.preventDefault(); // get rid of the navigation bahaviour
 
     if(!window.confirm("Are you sure you want to delete this note?")) return;
@@ -47,6 +47,6 @@ const NoteCard = ({note,setNotes}) => {
       </div>
     </link>
   )
-
+}
 
 export default NoteCard
