@@ -8,7 +8,7 @@ const NoteDetailPage = () => {
 
   const navigate = useNavigate()
 
-  const (id) = usrParams()
+  const {id} = usrParams()
 
   useEffect(() => {
     const fetchNote = async() => {
