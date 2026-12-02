@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { link } from "react-router"
 const CreatePage = () => {
   const [title,setTitle] = useState("");
   const [content,setContent] = useState("");
@@ -21,7 +20,7 @@ const CreatePage = () => {
       
       });
 
-      api.post("/users")
+    
       toast.success("Note created successfully!");
       Navigate("/");
     } catch (error) {
