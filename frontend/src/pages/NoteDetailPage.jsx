@@ -42,17 +42,20 @@ const NoteDetailPage = () => {
     }
   };
 
-  const handleSave = () => {
+  const handleSave = async () => {
     if(!note.title.trim() || !note.content.trim()){
       toast.error("Please add a title or content");
       return;
     }
 
-    setSaving(true)
+    setSaving(true);
 
     try{
-
+       await api.put(`/notes/${id}`,note)
+       toast.success("Note update successfully")
     } catch (error) {
+      console.log("error saving the note:",error);
+      toast.error("failed to update note");
 
     }finally {
       setSaving(false)
