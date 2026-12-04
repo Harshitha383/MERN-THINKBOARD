@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build":"npm install --prefix backend && npm install --prefix fronted && npm run build --prefix fronted"
+    "build":"npm install --prefix backend && npm install --prefix fronted && npm run build --prefix fronted && npm run build --prefix fronted",
+    "start":"npm run start --prefix backend"
   },
   "repository": {
     "type": "git",
